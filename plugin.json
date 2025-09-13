@@ -1,0 +1,22 @@
+{
+  "author": "Ritiko Development Team",
+  "categories": [
+    "content",
+    "cms"
+  ],
+  "dependencies": [],
+  "description": "Blogging plugin providing post management, comments, and content publishing functionality",
+  "django_apps": [
+    "plugins.blog_plugin"
+  ],
+  "email": "dev@ritiko.com",
+  "enabled": true,
+  "name": "Blog Plugin",
+  "tags": [
+    "blog",
+    "posts",
+    "publishing"
+  ],
+  "url": "https://github.com/ritiko/ritiko-py",
+  "version": "1.0.0"
+}
